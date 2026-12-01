@@ -8,6 +8,7 @@ import ResourcesPage from './pages/ResourcesPage';
 import AboutPage from './pages/AboutPage';
 import SuccessStoriesPage from './pages/SuccessStoriesPage';
 import ContactPage from './pages/ContactPage';
+import LegalPage from './pages/LegalPage';
 import NotFoundPage from './pages/NotFoundPage';
 
 export function AppRoutes() {
@@ -22,6 +23,9 @@ export function AppRoutes() {
         <Route path="about" element={<AboutPage />} />
         <Route path="success-stories" element={<SuccessStoriesPage />} />
         <Route path="contact" element={<ContactPage />} />
+        <Route path="terms" element={<LegalPage document="terms" />} />
+        <Route path="privacy" element={<LegalPage document="privacy" />} />
+        <Route path="refund-policy" element={<LegalPage document="refund" />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>

@@ -39,4 +39,19 @@ export const pageSeo = {
     description:
       'Apply to a TLBS program or contact the Thought Leadership Business School team.',
   },
+  '/terms': {
+    title: 'Terms of Use | Thought Leadership Business School',
+    description:
+      'Read the terms that apply when you access the Thought Leadership Business School website and services.',
+  },
+  '/privacy': {
+    title: 'Privacy Policy | Thought Leadership Business School',
+    description:
+      'Learn how Thought Leadership Business School collects, uses, protects, and manages personal information.',
+  },
+  '/refund-policy': {
+    title: 'Refund Policy | Thought Leadership Business School',
+    description:
+      'Review refund eligibility, request requirements, and processing information for Thought Leadership Business School programs.',
+  },
 } as const;
