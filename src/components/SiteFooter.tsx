@@ -103,9 +103,16 @@ const SiteFooter: React.FC = () => {
         </div>
       </div>
       <div className="mx-auto mt-14 max-w-[1200px] border-t border-tlbs-border px-6 md:px-10 lg:px-16">
-        <p className="pt-8 text-center text-xs text-tlbs-cream/45 md:text-left">
-          © {new Date().getFullYear()} Thought Leadership Business School. A brand of ENY Consulting Inc.
-        </p>
+        <div className="flex flex-col gap-5 pt-8 text-center md:flex-row md:items-center md:justify-between md:text-left">
+          <p className="text-xs text-tlbs-cream/45">
+            © {new Date().getFullYear()} Thought Leadership Business School. A brand of ENY Consulting Inc.
+          </p>
+          <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-xs text-tlbs-cream/55 md:justify-end">
+            <Link to="/privacy" className="transition-colors hover:text-tlbs-gold">Privacy</Link>
+            <Link to="/terms" className="transition-colors hover:text-tlbs-gold">Terms</Link>
+            <Link to="/refund-policy" className="transition-colors hover:text-tlbs-gold">Refund Policy</Link>
+          </nav>
+        </div>
       </div>
     </footer>
   );
